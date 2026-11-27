@@ -11,6 +11,8 @@ I hold a BSc in Computer Science and am completing an MSc in Information Technol
 ### [Jarvis Android](https://github.com/Pedurabo/Jarvis-Android)
 **Kotlin Android assistant for place discovery and navigation in Uganda**
 
+Repository access is private for both the Android client and geographic service.
+
 Jarvis uses natural-language chat to find nearby services, look up named destinations, and let users choose a place to open in Google Maps.
 
 - **Device-tested nearby discovery:** Hospitals, pharmacies and churches were verified over HTTPS without USB. Supermarket discovery also passed with both `near me` and `round me`.
